@@ -6,6 +6,7 @@
     "sitemapUrls": {
       "title": "Sitemap or RSS XML URLs",
       "type": "array",
+      "description": "List of XML sitemap or RSS/Atom feed URLs to monitor for new pages and updates.",
       "editor": "stringList",
       "prefill": [
         "https://edgeandpower-alt.github.io/smart-calc-hub/sitemap.xml"
